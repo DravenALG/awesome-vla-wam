@@ -474,6 +474,10 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 ## Robotic Agentics
 
+- [🌟] **Embo-Harness**, Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness. [![arXiv](https://img.shields.io/badge/arXiv-2611.31201-b31b1b.svg)](https://arxiv.org/abs/2611.31201) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dravenalg.github.io/projects/Embo-Harness/)
+
+- **ThinkLocoManip**, ThinkLocoManip: A Whole-Body Control Agentic Harness for Legged Loco-Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2610.34370-b31b1b.svg)](https://arxiv.org/abs/2610.34370)
+
 - [🌟] **Has GPT-6-Astra Achieved Embodied Intelligence?** [![arXiv](https://img.shields.io/badge/arXiv-2610.22471-b31b1b.svg)](https://arxiv.org/abs/2610.22471) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://sensenova.ai/has-gpt-6-astra-achieved-embodied-intelligence)
 
 - **COAP**, Embodied Turing Machines: Stateful Code for Robot Recursive Self-Improvement. [![arXiv](https://img.shields.io/badge/arXiv-2610.12369-b31b1b.svg)](https://arxiv.org/abs/2610.12369) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://etmcode-bit.github.io/)
