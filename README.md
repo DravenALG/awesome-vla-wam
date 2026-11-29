@@ -96,6 +96,7 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 
 ## VLA Models
+- **Epsilon-Tilde**, ε̃ (Epsilon Tilde): Does Initial Noise Induce Directional Bias in Vision-Language-Action Models? [![arXiv](https://img.shields.io/badge/arXiv-2611.33816-b31b1b.svg)](https://arxiv.org/abs/2611.33816) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://june65.github.io/Epsilon-Tilde/)
 
 - [🌟] **MINERVA**, MINERVA: How Small Can a Manipulation Policy Be and Still Solve LIBERO? [![arXiv](https://img.shields.io/badge/arXiv-2609.03715-b31b1b.svg)](https://arxiv.org/abs/2609.03715)
 
