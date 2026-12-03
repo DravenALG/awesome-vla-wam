@@ -498,6 +498,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **PhysEvo**, PhysEvo: Astra Can Act, Let It. [![arXiv](https://img.shields.io/badge/arXiv-2610.08995-b31b1b.svg)](https://arxiv.org/abs/2610.08995) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://anonymous-report-777.github.io/)
 
+- **OpenRUA**, OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies. [![arXiv](https://img.shields.io/badge/arXiv-2610.02459-b31b1b.svg)](https://arxiv.org/abs/2610.02459) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/terminalworld/OpenRUA) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://openrua.sh/)
+
 - **RPG**, Reconstruct, Practice, Go Real: Guided Self-Improvement for Embodied Agents. [![arXiv](https://img.shields.io/badge/arXiv-2610.02204-b31b1b.svg)](https://arxiv.org/abs/2610.02204) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://rpg-robot.github.io/)
 
 - **PyRUA-Lean**, Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens. [![arXiv](https://img.shields.io/badge/arXiv-2610.01939-b31b1b.svg)](https://arxiv.org/abs/2610.01939) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dagroup-pku.github.io/PyRUA-Lean/)
