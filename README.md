@@ -779,6 +779,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 ## Software
 
+- **unitree-sdk2-dds-doctor**, Zero-dependency read-only CycloneDDS XML auditor (500 ms lease generator), Python GC `SafeChannelGuard`, and ROS 2 Jazzy CMake validator for Unitree SDK2 / ROS 2 deployments. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://github.com/zbrteamo/unitree-sdk2-dds-doctor)
+
 - **Embodied.cpp**, Embodied.cpp: A Portable Inference Runtime of Embodied AI Models on Heterogeneous Robots. [![arXiv](https://img.shields.io/badge/arXiv-2607.02501-b31b1b.svg)](https://arxiv.org/abs/2607.02501) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://github.com/SEU-PAISys/Embodied.cpp)
 
 - **RCS**, Robot Control Stack: A Lean Ecosystem for Robot Learning at Scale. [![arXiv](https://img.shields.io/badge/arXiv-2509.14932-b31b1b.svg)](https://arxiv.org/abs/2509.14932) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robotcontrolstack.org)
